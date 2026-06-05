@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openbox_config xmlns="http://openbox.org/3.4/rc">
+  <resistance>
+    <strength>0</strength>
+    <screen_edge_strength>0</screen_edge_strength>
+  </resistance>
+  <focus>
+    <followMouse>yes</followMouse>
+    <focusNew>yes</focusNew>
+  </focus>
+  <desktops>
+    <number>1</number>
+  </desktops>
+  <theme>
+    <titleLayout></titleLayout>
+  </theme>
+  <applications>
+    <application class="*">
+      <decor>no</decor>
+      <fullscreen>yes</fullscreen>
+      <maximized>true</maximized>
+      <skip_taskbar>yes</skip_taskbar>
+      <skip_pager>yes</skip_pager>
+    </application>
+  </applications>
+  <keyboard/>
+  <mouse/>
+</openbox_config>

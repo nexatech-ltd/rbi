@@ -1,0 +1,17 @@
+services:
+  rbi:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rbi-kiosk
+    ports:
+      - "3389:3389"
+      - "5910:5910"
+      - "8080:8080"
+    restart: unless-stopped
+    shm_size: '2g'
+    environment:
+      - KIOSK_URL=https://search.brave.com
+      - RESOLUTION=1920x1080
+      - VNC_PASSWORD=kiosk
+      - USE_TOR=true
